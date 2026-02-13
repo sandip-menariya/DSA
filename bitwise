@@ -1,0 +1,25 @@
+BITWISE OPERATORS
+
+            a=2             b=4
+            010             100
+
+BITWISE a&b    010
+               100
+               000=0
+
+BITWISE a|b    010
+               100
+               110=6
+
+BITWISE a>>b   010 >> 4 = 0000 =   0
+
+BITWISE a<<b   010 << 4 = 100000 = 32
+
+BITWISE a^b   010
+              100
+              110 = 6
+
+BITWISE ~a   010 = 11111101
+            
+          
+                   
